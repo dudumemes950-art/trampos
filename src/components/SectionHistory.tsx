@@ -30,7 +30,7 @@ const SectionHistory = () => {
                 <span className="text-2xl">🎭</span>
                 <h3 className="font-serif text-lg font-semibold gold-text small-caps">{data.history.card1Title}</h3>
               </div>
-              <p className="cream-text opacity-80 leading-relaxed text-base">
+              <p className="cream-text opacity-80 leading-relaxed text-lg md:text-xl">
                 {data.history.card1Text}
               </p>
             </div>
@@ -44,7 +44,7 @@ const SectionHistory = () => {
                 <span className="text-2xl">🎶</span>
                 <h3 className="font-serif text-lg font-semibold gold-text small-caps">{data.history.card2Title}</h3>
               </div>
-              <p className="cream-text opacity-80 leading-relaxed text-base">
+              <p className="cream-text opacity-80 leading-relaxed text-lg md:text-xl">
                 {data.history.card2Text}
               </p>
             </div>
@@ -55,7 +55,7 @@ const SectionHistory = () => {
                 <span className="text-2xl">📜</span>
                 <h3 className="font-serif text-lg font-semibold gold-text small-caps">{data.history.card3Title}</h3>
               </div>
-              <p className="cream-text opacity-80 leading-relaxed text-base">
+              <p className="cream-text opacity-80 leading-relaxed text-lg md:text-xl">
                 {data.history.card3Text}
               </p>
             </div>

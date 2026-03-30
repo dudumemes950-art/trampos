@@ -27,7 +27,7 @@ const SectionIntro = () => {
         </p>
 
         <div className="glass-strong p-6 md:p-8 max-w-2xl mx-auto">
-          <p className="text-base md:text-lg leading-relaxed cream-text opacity-90">
+          <p className="text-lg md:text-xl leading-relaxed cream-text opacity-90">
             {data.intro.description}
           </p>
         </div>

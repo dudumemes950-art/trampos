@@ -22,7 +22,7 @@ const SectionImportance = () => {
             <img src={data.importance.commerceImg} alt="Comércio" className="w-full h-full object-cover min-h-[260px]" loading="lazy" width={1200} height={800} />
           </div>
           <div className="glass-strong p-6 md:p-8 flex flex-col justify-center">
-            <p className="cream-text opacity-90 leading-relaxed text-lg mb-4">
+            <p className="cream-text opacity-90 leading-relaxed text-xl mb-4">
               {data.importance.description}
             </p>
             <div className="h-px w-20" style={{ background: "linear-gradient(90deg, hsl(40, 55%, 62%), transparent)" }} />
@@ -34,7 +34,7 @@ const SectionImportance = () => {
             <div key={i} className="glass-warm p-6 text-center group hover:scale-[1.02] transition-transform duration-300">
               <span className="text-3xl block mb-3 group-hover:scale-110 transition-transform duration-300">{card.icon}</span>
               <h3 className="font-serif text-lg font-semibold gold-text small-caps mb-2">{card.title}</h3>
-              <p className="cream-text opacity-70 text-sm leading-relaxed">{card.text}</p>
+              <p className="cream-text opacity-70 text-base md:text-lg leading-relaxed">{card.text}</p>
             </div>
           ))}
         </div>

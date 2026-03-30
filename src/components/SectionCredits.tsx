@@ -20,7 +20,7 @@ const SectionCredits = () => {
             {/* Escola */}
             <div>
               <p className="text-xs uppercase tracking-widest gold-text mb-1 font-sans font-medium" style={{ fontFamily: "'Inter', sans-serif" }}>Escola</p>
-              <p className="text-lg font-serif cream-text">{data.credits.school}</p>
+              <p className="text-xl md:text-2xl font-serif cream-text">{data.credits.school}</p>
             </div>
 
             <div className="h-px w-24 mx-auto" style={{ background: "rgba(200,170,120,0.2)" }} />
@@ -29,11 +29,11 @@ const SectionCredits = () => {
             <div className="grid grid-cols-2 gap-6">
               <div>
                 <p className="text-xs uppercase tracking-widest gold-text mb-1 font-sans font-medium" style={{ fontFamily: "'Inter', sans-serif" }}>Disciplina</p>
-                <p className="text-base font-serif cream-text">{data.credits.subject}</p>
+                <p className="text-lg md:text-xl font-serif cream-text">{data.credits.subject}</p>
               </div>
               <div>
                 <p className="text-xs uppercase tracking-widest gold-text mb-1 font-sans font-medium" style={{ fontFamily: "'Inter', sans-serif" }}>Professor(a)</p>
-                <p className="text-base font-serif cream-text">{data.credits.teacher}</p>
+                <p className="text-lg md:text-xl font-serif cream-text">{data.credits.teacher}</p>
               </div>
             </div>
 
@@ -44,7 +44,7 @@ const SectionCredits = () => {
               <p className="text-xs uppercase tracking-widest gold-text mb-3 font-sans font-medium" style={{ fontFamily: "'Inter', sans-serif" }}>Alunos</p>
               <div className="grid grid-cols-2 gap-x-8 gap-y-2">
                 {data.credits.students.filter(name => name.trim() !== "").map((name, i) => (
-                  <p key={i} className="text-base font-serif cream-text opacity-85">{name}</p>
+                  <p key={i} className="text-lg md:text-xl font-serif cream-text opacity-85">{name}</p>
                 ))}
               </div>
             </div>
@@ -55,11 +55,11 @@ const SectionCredits = () => {
             <div className="grid grid-cols-2 gap-6">
               <div>
                 <p className="text-xs uppercase tracking-widest gold-text mb-1 font-sans font-medium" style={{ fontFamily: "'Inter', sans-serif" }}>Turma</p>
-                <p className="text-base font-serif cream-text">{data.credits.class}</p>
+                <p className="text-lg md:text-xl font-serif cream-text">{data.credits.class}</p>
               </div>
               <div>
                 <p className="text-xs uppercase tracking-widest gold-text mb-1 font-sans font-medium" style={{ fontFamily: "'Inter', sans-serif" }}>Ano</p>
-                <p className="text-base font-serif cream-text">{data.credits.year}</p>
+                <p className="text-lg md:text-xl font-serif cream-text">{data.credits.year}</p>
               </div>
             </div>
           </div>

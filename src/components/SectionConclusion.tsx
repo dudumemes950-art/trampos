@@ -17,7 +17,7 @@ const SectionConclusion = () => {
         </h2>
 
         <div className="glass-strong p-8 md:p-10 max-w-3xl mx-auto mb-8">
-          <p className="text-base md:text-lg leading-relaxed cream-text opacity-90">
+          <p className="text-lg md:text-xl leading-relaxed cream-text opacity-90">
             {data.conclusion.text}
           </p>
         </div>

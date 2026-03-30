@@ -23,7 +23,7 @@ const SectionEvolution = () => {
           <div className="md:col-span-3 flex flex-col gap-5">
             <div className="glass-warm p-6">
               <h3 className="font-serif text-xl font-semibold gold-text small-caps mb-4">{data.evolution.card1Title}</h3>
-              <p className="cream-text opacity-80 leading-relaxed text-base mb-5">
+              <p className="cream-text opacity-80 leading-relaxed text-lg md:text-xl mb-5">
                 {data.evolution.card1Text}
               </p>
               <div className="image-frame">
@@ -33,7 +33,7 @@ const SectionEvolution = () => {
 
             <div className="glass-warm p-6">
               <h3 className="font-serif text-xl font-semibold gold-text small-caps mb-3">{data.evolution.card2Title}</h3>
-              <p className="cream-text opacity-80 leading-relaxed text-base">
+              <p className="cream-text opacity-80 leading-relaxed text-lg md:text-xl">
                 {data.evolution.card2Text}
               </p>
             </div>
@@ -45,7 +45,7 @@ const SectionEvolution = () => {
               <img src={data.evolution.heroImg} alt="Carnaval" className="w-full h-full object-cover min-h-[250px]" loading="lazy" width={1920} height={1080} />
             </div>
             <div className="glass-quote p-5 text-center">
-              <p className="text-sm font-serif italic gold-light">
+              <p className="text-base md:text-lg font-serif italic gold-light">
                 {data.evolution.quote}
               </p>
             </div>

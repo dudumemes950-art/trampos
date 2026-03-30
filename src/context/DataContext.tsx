@@ -159,6 +159,11 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
           .eq('id', 1)
           .single();
         
+        if (error) {
+          console.error("Supabase Load Error: ", error.message);
+          return;
+        }
+
         if (configData && configData.data) {
           const parsed = configData.data;
           setData({
@@ -182,11 +187,19 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
     localStorage.setItem("carnaval_slide_data", JSON.stringify(newData));
     
     try {
-      await supabase
+      const { error } = await supabase
         .from('site_config')
         .upsert({ id: 1, data: newData });
+      
+      if (error) {
+        console.error("Supabase Error saving config:", error.message);
+        alert("Erro ao salvar no banco: " + error.message);
+      } else {
+        console.log("Salvo com sucesso no Supabase!");
+      }
     } catch(err) {
       console.error("Error saving config to Supabase", err);
+      alert("Erro crítico: " + err);
     }
   };
 

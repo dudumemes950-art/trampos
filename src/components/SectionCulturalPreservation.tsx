@@ -41,19 +41,19 @@ const SectionCulturalPreservation = () => {
                 </div>
                 <div>
                   <h3 className="font-serif text-xl font-semibold gold-text small-caps mb-3">{data.cultural.subtitle}</h3>
-                  <p className="cream-text opacity-80 leading-relaxed text-base">
+                  <p className="cream-text opacity-80 leading-relaxed text-lg md:text-xl">
                     {data.cultural.description1}
                   </p>
                 </div>
               </div>
               <div className="h-px w-full mb-5" style={{ background: "rgba(200,170,120,0.12)" }} />
-              <p className="cream-text opacity-80 leading-relaxed text-base">
+              <p className="cream-text opacity-80 leading-relaxed text-lg md:text-xl">
                 {data.cultural.description2}
               </p>
             </div>
 
             <div className="glass-quote p-6 text-center">
-              <p className="text-base md:text-lg italic font-serif gold-light">
+              <p className="text-lg md:text-xl italic font-serif gold-light">
                 {data.cultural.quote}
               </p>
             </div>
